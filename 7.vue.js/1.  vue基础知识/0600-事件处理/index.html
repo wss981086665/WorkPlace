@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <style>
+        button {
+            width: 100px;
+            height: 30px;
+            background-color: skyblue;
+            border-radius: 5px;
+            border: 0;
+            font-size: 16px;
+            font-weight: 600;
+            color: white;
+        }
+
+        button:hover {
+            background-color: rgb(94, 94, 255);
+        }
+    </style>
+    <script src="js/vue.js"></script>
+</head>
+
+<body>
+    <div id="example">
+        <h2>1.绑定监听</h2>
+        <button @click="test1">test1</button>
+        <button @click="test2('谢清照')">test2</button>
+        <button @click="test3">test3</button>
+        <button @click="test4('信鸽', $event)">test4</button>
+
+        <h2>2.事件修饰符</h2>
+        <div style="width:200px; height:200px;background:red" @click="test5">
+            <div style="width:100px; height:100px;background:skyblue" @click.stop="test6"></div>
+            <!--@click.stop的功能：阻止事件冒泡-->
+        </div>
+
+        <a href="http://www.baidu.com" @click.prevent="test7">去百度</a>
+        <!--@click:prevent"设置默认事件，阻止原有事件-->
+
+        <h2>3.按键修饰符</h2>
+        <input type="text" @keyup.13="test8">
+        <!--键盘处理事件，处理的键跟在keyup后面-->
+        <input type="text" @keyup.enter="test8">
+
+    </div>
+
+    <script>
+        new Vue({
+            el: '#example',
+            data: {
+                test1() {
+                    alert("test1")
+                },
+                test2(msg) {
+                    alert(msg)
+                },
+                test3(event) {
+                    alert(event.target.innerHTML)
+                },
+                test4(number, event) {
+                    alert(number + '---' + event.target.innerHTML)
+                },
+
+                test5() {
+                    alert("out")
+                },
+                test6() {
+                    alert("inner")
+                },
+
+                test7() {
+                    alert("去百度")
+                },
+
+                test8(event) {
+                    // if (event.keyCode === 13) { //13:回车键
+                    alert(event.target.value + ' ' + event.keyCode)
+                    // }       //原始实现方法
+                }
+            }
+        })
+    </script>
+</body>
+
+</html>

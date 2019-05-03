@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.wss.demo.mapper.UserMapper">
+    <resultMap type="com.wss.demo.domain.User" id="UserInfo">
+        <id column="id" property="id" />
+        <result column="name" property="name" />
+        <result column="gender" property="gender" />
+        <result column="age" property="age" />
+
+        <association column="card_id" property="card"
+                     javaType="com.wss.demo.domain.Card"
+                     select="com.wss.demo.mapper.CardMapper.selectById" />
+
+        <association column="job_id" property="job"
+                     javaType="com.wss.demo.domain.Job"
+                     select="com.wss.demo.mapper.JobMapper.selectBriefById" />
+
+        <collection column="id" property="hobbies"
+                    ofType="com.wss.demo.domain.Hobby"
+                    select="com.wss.demo.mapper.UserHobbyMapper.findHobbyById" />
+
+    </resultMap>
+
+    <select id="selectById" parameterType="Integer" resultMap="UserInfo">
+        select id, name, gender, age, job_id, card_id
+        from user where id = #{id};
+    </select>
+
+    <select id="selectByJobId" parameterType="Integer"
+            resultType="com.wss.demo.domain.User">
+        select id, name
+        from user where job_id = #{job_id};
+    </select>
+
+    <select id="selectAll" resultMap="UserInfo">
+        select id, name, gender, age,
+        job_id, card_id
+        from user
+    </select>
+
+    <insert id="insert" parameterType="com.wss.demo.domain.User"
+            useGeneratedKeys="true" keyProperty="id">
+        insert into user(name, gender,
+        age, job_id, card_id)
+        values(#{name}, #{gender}, #{age}, #{job.id},
+        #{card.id});
+    </insert>
+
+    <update id="update" parameterType="com.wss.demo.domain.User">
+        update user
+        <set>
+            <if test="name != null and name != ''">
+                name = #{name},
+            </if>
+            <if test="gender != null">
+                gender = #{gender},
+            </if>
+            <if test="age != null">
+                age = #{age},
+            </if>
+            <if test="job != null">
+                job_id = #{job.id},
+            </if>
+            <if test="card != null">
+                card_id = #{card.id},
+            </if>
+        </set>
+        where id = #{id};
+    </update>
+
+    <delete id="delete" parameterType="Integer">
+        delete from user where id = #{id};
+    </delete>
+</mapper>

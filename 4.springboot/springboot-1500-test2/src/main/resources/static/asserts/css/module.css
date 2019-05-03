@@ -1,0 +1,176 @@
+@charset "utf-8";
+html{
+	font-family: "宋体";
+	font-size: 12px;
+}
+body{
+	background: url("../img/aaa.jpg");
+}
+/*top start*/
+.top{
+	height: 30px;
+}
+.top_page{
+	width: 948px;
+	height: 30px;
+	margin: 0 auto;
+	padding-left: 10px;
+	padding-right: 10px;
+	background: #C9C9C9;
+	border: 1px solid #C9C9C9;
+}
+.top_page_l{
+	line-height: 30px;
+	font-size: 18px;
+}
+.top_page_r li{
+	float: left;
+	padding-left: 15px;
+	line-height: 30px;
+	font-size: 18px;
+}
+.top_page_r ul li s{
+	width: 14px;
+	height: 12px;
+	background: url(../img/sign.png);
+	display: inline-block;
+	vertical-align: middle;
+}
+.top_page_r ul li input{
+	width: 100px;
+}
+/*top end*/
+/*topic start*/
+.topic{
+	width: 958px;
+	height: 90px;
+	margin: 0 auto;
+	margin-top: 5px;
+	border: 1px solid skyblue;
+	padding-right: 10px;
+}
+.topic_l s{
+	width: 200px;
+	height: 70px;
+	margin: 10px 0 10px 20px;
+	display: inline-block;
+	background: url(../img/sign.png) 0 -13px;
+	vertical-align: middle;
+}
+.topic_r{
+	width: 280px;
+	height: 50px;
+	font-family: "楷体";
+	font-size: 35px;
+	color: yellow;
+	line-height: 50px;
+	margin-top: 20px;
+	word-break: break-all;
+}
+.body{
+	width: 968px;
+	height: 500px;
+	margin: 0 auto;
+	margin-top: 2px;
+	border: 1px solid #7FFF00;
+}
+.body .body_white_l{
+	width: 5%;
+	height: 500px;
+	background: red;
+}
+.body .body_white_r{
+	width: 5%;
+	height: 500px;
+	background: red;
+}
+.body .name{
+	width: 15%;
+	height: 459px;
+	padding-top: 42px;
+}
+.body .text{
+	width: 70%;
+	background: #C9C9C9;
+	height: 500px;
+}
+.body .btn{
+	width: 25%;
+	height: 500px;
+}
+.text_container{
+	margin-top: 30px;
+	margin-left: 30px;
+}
+.text_container input{
+	width: 70%;
+	height: 35px;
+	color: #999999;
+	font-size: 18px;
+	margin-top: 30px;
+}
+.text_container .btnn:hover{
+	background-color: aqua;
+	color: white;
+}
+.text_container .submit{
+	background: #4169E1;
+	width: 250px;
+	margin-left: 95px;
+	color: #000000;
+	border-radius: 20px;
+}
+.text_container .reset{
+	background: darkgoldenrod;
+	width: 250px;
+	margin-left: 95px;
+	color: #000000;
+	border-radius: 20px;
+}
+.name ul li{
+	padding-top: 28px;
+	font-size: 30px;
+}
+.name ul{
+	margin-left: 60px;
+}
+/*topic end*/
+
+.link {
+	width: 970px;
+	height: 103px;
+	border-top: 1px solid #DDDDDD;
+	margin: 0 auto;
+	margin-top: 11px;
+	color: #666666;
+	border-bottom: 3px solid #0A7EC3;
+}
+.link_p1 {
+	margin-top: 30px;
+}
+.link_p2 {
+	margin-top: 14px;
+	margin-left: 61px;
+}
+.aboutMe {
+	height: 91px;
+	width: 970px;
+	margin: 0 auto;
+}
+.aboutMe p {
+	margin-top: 14px;
+	text-align: center;
+}
+.last{
+	width: 970px;
+	height: 30px;
+	margin: 0 auto;
+	background: #4169E1;
+}
+.next{
+	width: 970px;
+	height: 30px;
+	margin: 0 auto;
+	background: white;
+}
+

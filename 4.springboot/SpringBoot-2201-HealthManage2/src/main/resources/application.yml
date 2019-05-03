@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    username: admin
+    password: 123456
+    driver-class-name: com.mysql.jdbc.Driver
+    url: jdbc:mysql://47.106.242.51:3306/MySQL1
+
+    schema:
+     - classpath:sql/food.sql
+     - classpath:sql/sport.sql
+     - classpath:sql/user_food_history.sql
+     - classpath:sql/user_index.sql
+     - classpath:sql/user_sport_history.sql
+mybatis:
+  configuration:
+      map-underscore-to-camel-case: true
+server:
+  port: 8082
+
+
+

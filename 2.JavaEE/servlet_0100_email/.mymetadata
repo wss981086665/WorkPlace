@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-module
+  type="WEB"
+  name="servlet_0100_email"
+  id="myeclipse.1533082258267"
+  context-root="/hellojava"
+  j2ee-spec="5.0"
+  archive="servlet_0100_email.war">
+  <attributes>
+    <attribute name="webrootdir" value="WebRoot" />
+  </attributes>
+</project-module>
+

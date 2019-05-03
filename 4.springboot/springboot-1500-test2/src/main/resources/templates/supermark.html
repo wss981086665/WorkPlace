@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.or">
+<head>
+	<meta charset="UTF-8">
+	<title>北猫的猫粮基地</title>
+	<link href="asserts/css/common.css" th:href="@{/asserts/css/common.css}" rel="stylesheet">
+	<link href="asserts/css/cssReset.css" th:href="@{/asserts/css/cssReset.css}" rel="stylesheet">
+	<link href="asserts/css/supermark.css" th:href="@{/asserts/css/supermark.css}" rel="stylesheet">
+</head>
+<body>
+
+<!--背景音乐-->
+<embed src="asserts/music/bbb.flac" hidden="true" autostart="true" loop="loop"></embed>
+
+<!--start 页面的顶部-->
+<div class="top">
+	<div class="top_page">
+		<div class="top_page_l fl">您好,欢迎来到我的测试网站(声明:纯HTML页面，无法实现任何功能！！！)</div>
+		<div class="top_page_r fr">
+			<ul>
+				<li><a href="#">测试网站首页</a></li>
+				<li><a href="#">我的商务室</a><s></s></li>
+				<li><a href="#">我的收藏</a><s></s></li>
+				<li><a href="#">建材服务</a><s></s></li>
+				<li><a href="#">客服中心</a><s></s></li>
+				<li><a href="#">网站导航</a><s></s></li>
+			</ul>
+		</div>
+	</div>
+</div>
+<!--end 页面的顶部-->
+<!--logo start-->
+<div class="logo">
+	<h1 class="logo-l fl">北国猫的猫粮</h1>    <!--用H1标签起到优化引擎作用-->
+	<div class="logo-r fr">
+		<div class="logo_r_content">
+			<input type="input" class="logo_r_search fl" placeholder="请输入关键字" />
+			<input type="button" value="搜索" class="logo_r_btn fl" />
+		</div>
+	</div>
+</div>
+<!--logo end-->
+
+<!--start 导航-->
+<div class="nav">
+	<ul>
+		<li><a href="#">首页</a></li>
+		<li><a href="#">建筑材料</a></li>
+		<li><a href="#">儿童安全座椅</a></li>
+		<li><a href="#">工艺美术品</a></li>
+	</ul>
+</div>
+<!--end 导航-->
+
+<!--start banner-->
+<div class="ad">
+	<div class="subNav fl">
+		<h2>北猫猫粮</h2>
+		<ul>
+			<li><s></s><a href="#">建筑材料</a></li>
+			<li><s></s><a href="#">儿童安全座椅</a></li>
+			<li><s></s><a href="#">工艺美术品</a></li>
+			<li><s></s><a href="#">建筑材料</a></li>
+			<li><s></s><a href="#">儿童安全座椅</a></li>
+			<li><s></s><a href="#">工艺美术品</a></li>
+		</ul>
+	</div>
+	<div class="mian" id="main">
+		<div class="banner" id="banner">
+			<div class="banner-slide slide-active image1 fl"></div>
+			<div class="banner-slide image2 fl"></div>
+			<div class="banner-slide image3 fl"></div>
+			<div class="banner-slide image4 fl"></div>
+			<div class="banner-slide image5 fl"></div>
+			<div class="banner-slide image6 fl"></div>
+			<div class="banner-slide image7 fl"></div>
+		</div>
+
+		<!-- 圆点导航 -->
+		<div class="dots" id="dots">
+			<span class="active"></span>
+			<span></span>
+			<span></span>
+			<span></span>
+			<span></span>
+			<span></span>
+			<span></span>
+		</div>
+	</div>
+
+	<div class="message">
+		<div class="message_top">
+			<p class="fw">南国猫大众版</p>
+			<s class="fl"></s><p class="cheap fl">价格实惠，量身为营销预算不<br>多的供应商所设。<a href="#">了解详情</a></p>
+		</div>
+		<div class="message_bottom">
+			<p class="findMessage">找信息或发信息遇到问题</p>
+			<p class="phone"><s></s>0124-123456</p>
+			<input type="button" class="btn"/>
+		</div>
+	</div>
+</div>
+<!--end banner-->
+
+<div class="material">建筑材料</div>
+<!--start 具体信息-->
+<div class="product">
+	<div class="product_l fl">
+		<div class="product_l_top">
+			<div class="p_l_t_product1 fl">
+				<div class="buy fl">
+					<div class="img"><s></s></div>
+					<input type="button" value="立即购买" class="btn"/>
+				</div>
+				<div class="explain fl">
+					<p class="goodWife">南国猫晾衣架&nbsp;南国猫粮&nbsp;升降双杆</p>
+					<p class="auto">自动换挡&nbsp;安全耐用<br/>稳定性好&nbsp;抗氧化性</p>
+					<p class="money"><span>***.**</span><s>￥***.**</s></p>
+					<p class="buyed">限量**件，已售**件</p>
+				</div>
+			</div>
+			<div class="p_l_t_product1 fl">
+				<div class="buy fl">
+					<div class="img"><s></s></div>
+					<input type="button" value="立即购买" class="btn"/>
+				</div>
+				<div class="explain fl">
+					<p class="goodWife">南国猫晾衣架&nbsp;南国猫粮&nbsp;升降双杆</p>
+					<p class="auto">自动换挡&nbsp;安全耐用<br/>稳定性好&nbsp;抗氧化性</p>
+					<p class="money"><span>***.**</span><s>￥***.**</s></p>
+					<p class="buyed">限量**件，已售**件</p>
+				</div>
+			</div>
+		</div>
+		<div class="product_l_line"></div>
+		<div class="product_l_top">
+			<div class="p_l_t_product1 fl">
+				<div class="buy fl">
+					<div class="img"><s></s></div>
+					<input type="button" value="立即购买" class="btn"/>
+				</div>
+				<div class="explain fl">
+					<p class="goodWife">南国猫晾衣架&nbsp;南国猫粮&nbsp;升降双杆</p>
+					<p class="auto">自动换挡&nbsp;安全耐用<br/>稳定性好&nbsp;抗氧化性</p>
+					<p class="money"><span>***.**</span><s>￥***.**</s></p>
+					<p class="buyed">限量**件，已售**件</p>
+				</div>
+			</div>
+			<div class="p_l_t_product2 fl">
+				<div class="buy fl">
+					<div class="img"><s></s></div>
+					<input type="button" value="立即购买" class="btn"/>
+				</div>
+				<div class="explain fl">
+					<p class="goodWife">南国猫晾衣架&nbsp;南国猫粮&nbsp;升降双杆</p>
+					<p class="auto">自动换挡&nbsp;安全耐用<br/>稳定性好&nbsp;抗氧化性</p>
+					<p class="money"><span>***.**</span><s>￥***.**</s></p>
+					<p class="buyed">限量**件，已售**件</p>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="product_r fr">
+		<h2>猫粮咨询</h2>
+		<ul>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+		</ul>
+	</div>
+</div>
+<!--end 具体信息-->
+<div class="div"></div>
+<div class="material">工艺美术品</div>
+<!--start 具体信息-->
+<div class="product">
+	<div class="product_l fl">
+		<div class="product_l_top">
+			<div class="p_l_t_product1 fl">
+				<div class="buy fl">
+					<div class="img"><s></s></div>
+					<input type="button" value="立即购买" class="btn"/>
+				</div>
+				<div class="explain fl">
+					<p class="goodWife">南国猫晾衣架&nbsp;南国猫粮&nbsp;升降双杆</p>
+					<p class="auto">自动换挡&nbsp;安全耐用<br/>稳定性好&nbsp;抗氧化性</p>
+					<p class="money"><span>***.**</span><s>￥***.**</s></p>
+					<p class="buyed">限量**件，已售**件</p>
+				</div>
+			</div>
+			<div class="p_l_t_product1 fl">
+				<div class="buy fl">
+					<div class="img"><s></s></div>
+					<input type="button" value="立即购买" class="btn"/>
+				</div>
+				<div class="explain fl">
+					<p class="goodWife">南国猫晾衣架&nbsp;南国猫粮&nbsp;升降双杆</p>
+					<p class="auto">自动换挡&nbsp;安全耐用<br/>稳定性好&nbsp;抗氧化性</p>
+					<p class="money"><span>***.**</span><s>￥***.**</s></p>
+					<p class="buyed">限量**件，已售**件</p>
+				</div>
+			</div>
+		</div>
+		<div class="product_l_line"></div>
+		<div class="product_l_top">
+			<div class="p_l_t_product1 fl">
+				<div class="buy fl">
+					<div class="img"><s></s></div>
+					<input type="button" value="立即购买" class="btn"/>
+				</div>
+				<div class="explain fl">
+					<p class="goodWife">南国猫晾衣架&nbsp;南国猫粮&nbsp;升降双杆</p>
+					<p class="auto">自动换挡&nbsp;安全耐用<br/>稳定性好&nbsp;抗氧化性</p>
+					<p class="money"><span>***.**</span><s>￥***.**</s></p>
+					<p class="buyed">限量**件，已售**件</p>
+				</div>
+			</div>
+			<div class="p_l_t_product2 fl">
+				<div class="buy fl">
+					<div class="img"><s></s></div>
+					<input type="button" value="立即购买" class="btn"/>
+				</div>
+				<div class="explain fl">
+					<p class="goodWife">南国猫晾衣架&nbsp;南国猫粮&nbsp;升降双杆</p>
+					<p class="auto">自动换挡&nbsp;安全耐用<br/>稳定性好&nbsp;抗氧化性</p>
+					<p class="money"><span>***.**</span><s>￥***.**</s></p>
+					<p class="buyed">限量**件，已售**件</p>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="product_r fr">
+		<h2>猫粮咨询</h2>
+		<ul>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+			<li><s></s><a href="#">南国猫粮市场7月17日质量检测</a></li>
+		</ul>
+	</div>
+</div>
+<!--end 具体信息-->
+
+<!--start 友情链接-->
+<div class="link">
+	<p class="link_p1">友情链接：百度&nbsp;新浪&nbsp;传智播客&nbsp;搜狐&nbsp;王顺顺</p>
+	<p class="link_p2">百度&nbsp;新浪&nbsp;传智播客&nbsp;搜狐&nbsp;荣耀王者</p>
+</div>
+<!--end 友情链接-->
+
+<!--start 关于我们-->
+<div class="aboutMe">
+	<p>关于我们  | 关于他们 | 关于你们 | 关于传智播客 | 关于王顺顺</p>
+	<p>关于我们  | 关于他们 | 关于你们 | 关于传智播客 | 关于王顺顺</p>
+	<p>本站网络实名：南北之国猫</p>
+</div>
+<!--end 关于我们-->
+ <script type="text/javascript" src="assert/js/style.js" th:src="@{/asserts/js/style.js}"></script>
+</body>
+</html>

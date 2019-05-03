@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>南国猫邮箱</title>
+    <style>
+        .body{
+            margin-top: 200px;
+            font-size: 18px;
+            font-family: 楷体;
+        }
+
+        .label{
+            font-family: 楷体;
+            font-size: 18px;
+        }
+        .email{
+            width: 300px;
+            height: 40px;
+            border: none;
+        }
+        .email:hover{
+            border-color: #c47eff;
+            border-width: 2px;
+        }
+        .sign{
+            background-color: blue;
+            width: 90px;
+            height: 40px;
+            font-size: 18px;
+            font-family: 楷体;
+            border: none;
+            margin-top: 20px;
+            border-radius: initial;
+        }
+        .sign:hover{
+            background-color: #2de8ff;
+            border-color: aqua;
+            border-width: 2px;
+        }
+    </style>
+</head>
+<body background="aaa.jpg" bgcolor="#b8860b">
+     <div align="center">
+         <form class="body" action="user/login" th:action="@{user/login}" method="post">
+             <h1>请登陆</h1>
+         <input type="text" name="sendmail" placeholder="Email" class="email"><br>
+         <input type="submit" class="sign" value="登陆">
+         </form>
+     </div>
+</body>
+</html>

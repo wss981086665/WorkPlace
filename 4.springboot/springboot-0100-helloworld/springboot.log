@@ -1,0 +1,18 @@
+2018-08-08 11:16:58.101  INFO 4740 --- [main] Springboot0100HelloworldApplicationTests : Starting Springboot0100HelloworldApplicationTests on LAPTOP-6UGGHF7C with PID 4740 (started by lenovo in G:\程序文件基地\idea project\springboot-0100-helloworld)
+2018-08-08 11:16:58.103 DEBUG 4740 --- [main] Springboot0100HelloworldApplicationTests : Running with Spring Boot v2.0.4.RELEASE, Spring v5.0.8.RELEASE
+2018-08-08 11:16:58.106  INFO 4740 --- [main] Springboot0100HelloworldApplicationTests : No active profile set, falling back to default profiles: default
+2018-08-08 11:16:58.156  INFO 4740 --- [main] o.s.w.c.s.GenericWebApplicationContext   : Refreshing org.springframework.web.context.support.GenericWebApplicationContext@5be1d0a4: startup date [Wed Aug 08 11:16:58 CST 2018]; root of context hierarchy
+2018-08-08 11:16:59.445  INFO 4740 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped URL path [/**/favicon.ico] onto handler of type [class org.springframework.web.servlet.resource.ResourceHttpRequestHandler]
+2018-08-08 11:16:59.630  INFO 4740 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : Looking for @ControllerAdvice: org.springframework.web.context.support.GenericWebApplicationContext@5be1d0a4: startup date [Wed Aug 08 11:16:58 CST 2018]; root of context hierarchy
+2018-08-08 11:16:59.730  INFO 4740 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped "{[/hello]}" onto public java.lang.String com.wss.springboot.Conteoller.HelloController.hello()
+2018-08-08 11:16:59.734  INFO 4740 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped "{[/error]}" onto public org.springframework.http.ResponseEntity<java.util.Map<java.lang.String, java.lang.Object>> org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController.error(javax.servlet.http.HttpServletRequest)
+2018-08-08 11:16:59.735  INFO 4740 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped "{[/error],produces=[text/html]}" onto public org.springframework.web.servlet.ModelAndView org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController.errorHtml(javax.servlet.http.HttpServletRequest,javax.servlet.http.HttpServletResponse)
+2018-08-08 11:16:59.765  INFO 4740 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped URL path [/webjars/**] onto handler of type [class org.springframework.web.servlet.resource.ResourceHttpRequestHandler]
+2018-08-08 11:16:59.765  INFO 4740 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped URL path [/**] onto handler of type [class org.springframework.web.servlet.resource.ResourceHttpRequestHandler]
+2018-08-08 11:17:00.096  INFO 4740 --- [main] Springboot0100HelloworldApplicationTests : Started Springboot0100HelloworldApplicationTests in 2.579 seconds (JVM running for 3.637)
+2018-08-08 11:17:00.202 TRACE 4740 --- [main] Springboot0100HelloworldApplicationTests : 这是trace日志...
+2018-08-08 11:17:00.202 DEBUG 4740 --- [main] Springboot0100HelloworldApplicationTests : 这是debug日志...
+2018-08-08 11:17:00.202  INFO 4740 --- [main] Springboot0100HelloworldApplicationTests : 这是info日志...
+2018-08-08 11:17:00.202  WARN 4740 --- [main] Springboot0100HelloworldApplicationTests : 这是warn日志...
+2018-08-08 11:17:00.202 ERROR 4740 --- [main] Springboot0100HelloworldApplicationTests : 这是error日志...
+2018-08-08 11:17:00.207  INFO 4740 --- [Thread-2] o.s.w.c.s.GenericWebApplicationContext   : Closing org.springframework.web.context.support.GenericWebApplicationContext@5be1d0a4: startup date [Wed Aug 08 11:16:58 CST 2018]; root of context hierarchy

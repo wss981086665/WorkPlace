@@ -1,0 +1,92 @@
+@charset "utf-8";
+html{
+    font-family: "宋体";
+    font-size: 18px;
+}
+body{
+    background: url(../img/aal.jpg);
+}
+.top{
+    height: 30px;
+}
+.top_page{
+    width: 970px;
+    height: 30px;
+    margin: 0 auto;
+}
+.white{
+    height: 150px;
+    width: 968px;
+    margin: 0 auto;
+}
+.body{
+    width: 600px;
+    height: 350px;
+    border: 2px solid #7FFF00;
+    margin: 0 auto;
+}
+.body_l{
+    width: 120px;
+    height: 318px;
+    padding-top: 30px;
+    padding-left: 10px;
+    border: 1px solid #7FFF00;
+}
+
+.body_l .sign{
+    font-family: 楷体;
+    font-size: 28px;
+    color: white;
+    margin-top: 34px;
+}
+.body_r{
+    width: 70%;
+    height: 100%;
+}
+.body_r input{
+    width: 85%;
+    height: 40px;
+    border-radius: 20px;
+    margin-left: 15px;
+    margin-top: 60px;
+    color: #999999;
+}
+.body .btnn{
+    margin-top: 30px;
+    width: 100px;
+    color: #000000;
+    border-radius: 20px;
+    font-size: 20px;
+    font-family: "楷体";
+    color: #000000;
+}
+.body .submit{
+    background: #4169E1;
+    margin-left: 65px;
+}
+.body .reset{
+    background: red;
+    color: #000000;
+}
+.body_r .btnn:hover{
+    color: white;
+    background: chartreuse;
+}
+.end_white{
+    height: 300px;
+}
+.body_r .language{
+    width:80%;
+    color: white;
+    height: 50px;
+    line-height: 50px;
+    margin-left: 95px;
+    margin-top: 70px;
+    float: none;
+}
+.body_r .language .btn-sm{
+    margin-left: 20px;
+    border: 1px solid red;
+    background: #C9C9C9;
+    color: red;
+}

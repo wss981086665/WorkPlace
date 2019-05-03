@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.or">
+<head>
+    <meta charset="utf-8" />
+    <title>学习信息收集系统</title>
+    <link href="asserts/css/common.css" th:href="@{/asserts/css/common.css}" rel="stylesheet">
+    <link href="asserts/css/cssReset.css" th:href="@{/asserts/css/cssReset.css}" rel="stylesheet">
+    <link href="asserts/css/module.css" th:href="@{/asserts/css/module.css}" rel="stylesheet">
+</head>
+<body>
+<!--top start-->
+<div class="top">
+    <div class="top_page">
+        <div class="top_page_l fl">您好,欢迎来到学生信息收集系统</div>
+        <div class="top_page_r fr">
+            <ul>
+                <li><a href="/">登陆<s></s></a></li>
+                <li>
+                    <form action="/user/getByName" th:action="@{/user/getByName}" method="get">
+                        <input type="text" name="name" placeholder="name-->">
+                        <input type="submit" value="查询信息">
+                    </form>
+                </li>
+                <li><a href="/email.html">反馈我们<s></s></a></li>
+                <li><a href="/supermark.html">南国猫商城<s></s></a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!--top end-->
+<!--title start-->
+<div class="topic">
+    <div class="topic_l fl"><s></s></div>
+    <div class="topic_r fr">欢迎:[[${session.msg}]]</div>
+</div>
+<!--topic end-->
+<!--body start-->
+<div class="body">
+    <div class="body_white_l fl"></div>
+    <div class="name fl">
+        <ul>
+            <li>姓名:</li>
+            <li>性别:</li>
+            <li>邮箱:</li>
+            <li>学号:</li>
+            <li>兴趣:</li>
+        </ul>
+    </div>
+    <div class="text fl">
+        <div class="text_container">
+            <form action="/user/insert" th:action="@{/user/insert}" method="post">
+                <input type="text" class="username fl" placeholder="name" name="name"/><br>
+                <input type="text" class="gender fl" placeholder="gender(男 0,女 1)" name="gender"/><br>
+                <input type="text" class="email fl" placeholder="email" name="email"/><br>
+                <input type="text" class="idcard fl" placeholder="idcard" name="idcard"/><br>
+                <input type="text" class="hobby fl" placeholder="hobby" name="hobby"/>
+                <input type="submit" class="submit btnn fl" value="提交"/><br>
+                <input type="reset" class="reset btnn fl" value="清除"/>
+            </form>
+        </div>
+    </div>
+    <div class="body_white_r fr"></div>
+</div>
+<!--body end-->
+
+<div class="last"></div>
+<div class="next"></div>
+<div class="last"></div>
+<div class="next"></div>
+<div class="last"></div>
+<div class="next"></div>
+<div class="last"></div>
+<div class="next"></div>
+<div class="last"></div>
+
+<!--start 友情链接-->
+<div class="link">
+    <p class="link_p1">友情链接：百度&nbsp;新浪&nbsp;传智播客&nbsp;搜狐&nbsp;王顺顺</p>
+    <p class="link_p2">百度&nbsp;新浪&nbsp;传智播客&nbsp;搜狐&nbsp;荣耀王者</p>
+</div>
+<!--end 友情链接-->
+
+<!--start 关于我们-->
+<div class="aboutMe">
+    <p>关于我们  | 关于他们 | 关于你们 | 关于传智播客 | 关于王顺顺</p>
+    <p>关于我们  | 关于他们 | 关于你们 | 关于传智播客 | 关于王顺顺</p>
+    <p>本站网络实名：南北之国猫</p>
+</div>
+<!--end 关于我们-->
+</body>
+</html>

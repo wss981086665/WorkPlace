@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+  <script type="text/javascript" src="js/vue.js"></script>
+  <script type="text/javascript" src="js/vue-myPlugin.js"></script>
+</head>
+
+<body>
+
+  <div id="test">
+    <p v-my-directive="msg"></p>
+  </div>
+
+  <script type="text/javascript">
+    //声明使用插件
+    Vue.use(MyPlugin) //内部会执行MyPlugin.install(Vue)
+
+    Vue.myGlobalMethod()
+
+
+    const vm = new Vue({
+      el: '#test',
+      data: {
+        msg: 'I Love You!'
+      }
+    })
+    vm.$myMethod();
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,28 @@
+.body{
+	width: 100%;
+	height: 350px;
+	background: #C9C9C9;
+	margin-top: 100px;
+	padding-top: 150px;
+}
+.information{
+	height: 60px;
+	font-family: "楷体";
+	font-size: 20px;
+	color: seagreen;
+	border: 1px solid green;
+}
+.body input{
+	width: 100px;
+	height: 30px;
+	background: #4169E1;
+	font-family: "微软雅黑";
+	font-size: 20px;
+	border: 0;
+	margin-top: 10px;
+	margin-left: 20px;
+}
+.body input:hover{
+	color: white;
+	background: chartreuse;
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project default="javadoc">
+    <target name="javadoc">
+        <javadoc access="public" author="true" classpath="D:\myEclipse\plugins\com.genuitec.eclipse.j2eedt.core_13.0.0.me201612211440\data\libraryset\EE_7\javaee-api-7.0.jar;D:\myEclipse\plugins\com.genuitec.eclipse.j2eedt.core_13.0.0.me201612211440\data\libraryset\JSTL1.2.2\lib\jstl-impl-1.2.2.jar;D:\myEclipse\plugins\com.genuitec.eclipse.j2eedt.core_13.0.0.me201612211440\data\libraryset\JSTL1.2.1\lib\javax.servlet.jsp.jstl.jar;D:\myEclipse\plugins\com.genuitec.eclipse.j2eedt.core_13.0.0.me201612211440\data\libraryset\EE_7\activation-1.1.jar;D:\myEclipse\plugins\com.genuitec.eclipse.j2eedt.core_13.0.0.me201612211440\data\libraryset\EE_7\javax.mail-1.5.0.jar;C:\Java\javax.mail.jar" destdir="doc" nodeprecated="false" nodeprecatedlist="false" noindex="false" nonavbar="false" notree="false" packagenames="com.hcy.until" source="1.7" sourcepath="src" splitindex="true" use="true" version="true"/>
+    </target>
+</project>

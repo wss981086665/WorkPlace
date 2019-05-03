@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:mysql://172.36.137.149/sign
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.jdbc.Driver
+
+  jpa:
+    hibernate:
+    #更新或者创建数据表结构
+      ddl-auto: update
+    show-sql: true

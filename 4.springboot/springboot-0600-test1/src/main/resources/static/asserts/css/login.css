@@ -1,0 +1,35 @@
+body{
+    margin-top: 200px;
+    font-size: 18px;
+    font-family: 楷体;
+    background: url("../img/aaa.jpg");
+}
+
+.label{
+    font-family: 楷体;
+    font-size: 18px;
+}
+.email{
+    width: 300px;
+    height: 40px;
+    border: none;
+}
+.email:hover{
+    border-color: #c47eff;
+    border-width: 2px;
+}
+.sign{
+    background-color: blue;
+    width: 90px;
+    height: 40px;
+    font-size: 18px;
+    font-family: 楷体;
+    border: none;
+    margin-top: 20px;
+    border-radius: initial;
+}
+.sign:hover{
+    background-color: #2de8ff;
+    border-color: aqua;
+    border-width: 2px;
+}

@@ -1,0 +1,305 @@
+/*body 1 start*/
+.body-1{
+    width: 1536px;
+    height: 1980px; 
+    margin: 0 auto;   
+}
+.body-left{
+    width: 175px;
+    height: 1980px;
+    background-color: rgba(50,50,50,1);
+}
+.body-left a{
+    margin-left: 50px;
+}
+.body-left-top{
+    width: 175px;
+    height: 200px;
+    background: url("../img/aau.jpg");
+}
+.body-left-topic{
+    width: 175px;
+    height: 45px;
+    text-align: center;
+    font-size: 18px;
+    color: white;
+    line-height: 45px;
+    font-family: Consolas;
+}
+.body-left-topic:hover{
+    background-color: rgba(255, 255, 255, 0.2);
+}
+.body-right{
+    width: 1361px;
+    height: 1980px;
+    position: relative;
+}
+.body-right-top{
+    width: 1361px;
+    height: 550px;
+    position: relative;
+    background-color: rgba(55,55,55,1);
+}
+.body-right-top-s{
+    width: 300px;
+    height: 340px;
+    margin-top: 40px;
+    margin-left: 110px;
+    transition: 0.2s linear;   /*引入动画*/
+    -webkit-transition: 0.2s linear;
+    -moz-transition: 0.2s linear;
+    -o-transition: 0.2s linear;
+}
+.body-right-top-s:hover{
+    transform: scale(1.2);   /*创建动画:放大1.2倍*/
+    /*增加支持浏览器的内核*/
+    -webkit-transform:  scale(1.2);
+    -moz-transform: scale(1.2);
+    -o-transform: scale(1.2);
+}
+.body-right-top-1{
+    background: url("../img/aar.jpg");
+}
+.body-right-top-2{
+    background: url("../img/aav.jpg");
+}
+.body-right-top-3{
+    background: url("../img/aba.jpg");
+}
+.body-right-top-font{
+    width: 1361px;
+    height: 70px;
+    position: absolute;
+    top: 430px;
+    font-style: italic;
+    color: white;
+    font-weight: 100px;
+    font-size: 50px;
+    text-align: center;
+    line-height: 70px;
+    font-family: Consolas;
+}
+.body-right-top-b{
+    border: none;
+    width: 1361px;
+    height: 400px;
+    background: url("../img/abe.jpg");
+}
+.body-right-top-c{
+    border: none;
+    width: 850px;
+    margin-left: 511px;
+    height: 150px;
+    background: url("../img/abf.jpg");
+}
+.body-right-middle-1{
+    width: 400px;
+    height: 400px;
+    position: absolute;
+    top: 970px;
+    left: 111px;
+}
+.body-right-middle-1-img{
+    width: 400px;
+    height: 300px;
+    margin-bottom: 28px;
+    background: url("../img/abg.jpg");
+}
+.body-right-middle-1-font{
+    font-style: italic;
+    font-size: 18px;
+    font-weight: 900;
+}
+.body-right-middle-1-font3{
+    font-size: 10px;
+    margin-top: 10px;
+}
+.body-right-middle-2{
+    width: 400px;
+    height: 270px;
+    position: absolute;
+    top: 1100px;
+    left: 511px;
+    background: url("../img/abh.jpg");
+}
+.body-right-middle-line{
+    margin-top: 303px;
+    margin-left: 0;
+    width: 911px;
+}
+.body-right-middle-3{
+    width: 450px;
+    height: 880px;
+    position: absolute;
+    top: 1100px;
+    left: 911px;
+    background-color: rgba(155, 155, 155, 0.1);
+}
+.body-right-middle-3 .textarea1 .topic1{
+    font-size: 23px;
+    margin-top: 30px;
+    margin-left: 80px;
+    font-weight: 900;
+}
+.body-right-middle-3 .textarea1 .topic2{
+    font-size: 10px;
+    margin-top: 15px;
+    margin-left: 50px;
+}
+.body-right-middle-3 .textarea1 .topic3{
+    font-size: 15px;
+    margin-left: 80px;
+    font-weight: 700;
+}
+.body-right-middle-3 .textarea1 .topic4{
+    margin-left: 80px;
+    margin-top: 5px;
+    font-size: 12px;
+}
+.body-right-middle-3 .textarea2 .topic2{
+    font-size: 10px;
+    margin-top: 35px;
+    margin-left: 50px;
+}
+.body-right-middle-3 .textarea2 .topic3{
+    font-size: 15px;
+    margin-left: 80px;
+    font-weight: 700;
+}
+.body-right-middle-3 .textarea2 .topic4{
+    margin-left: 80px;
+    margin-top: 5px;
+    font-size: 12px;
+}
+.body-right-middle-3 .image{
+    width: 300px;
+    height: 300px;
+    margin-top: 70px;
+    margin-left: 70px;
+    background-color: burlywood;
+    background: url("../img/aar.png");
+}
+.body-right-middle-3 .textarea3 .topic1{
+    font-size: 23px;
+    margin-top: 30px;
+    margin-left: 80px;
+    font-weight: 900;
+}
+.body-right-middle-3 .textarea3 .topic2{
+    font-size: 15px;
+    margin-left: 80px;
+    font-weight: 700;
+}
+.body-right-middle-4{
+    width: 911px;
+    height: 545px;
+    position: absolute;
+    top: 1435px;
+    background: url("../img/abi.jpg");
+}
+.body-right-middle-4 .content{
+    width: 750px;
+    height: 350px;
+    background-color: rgba(155, 155, 155, 0.4);
+    border-radius:20px;
+    margin: auto auto;
+    margin-top: 120px;
+    position: relative;
+}
+.body-right-middle-4 .content .miaoge{
+    width: 750px;
+    height: 70px;
+    line-height: 70px;
+    text-align: center;
+    font-family: 楷体;
+    font-size: 30px;
+    font-weight: 700;
+    border-radius:20px;
+    background-color: rgba(234, 253, 147, 0.2);
+}
+.body-right-middle-4 .content .miaoge .text-button{
+    background-color: rgb(252, 230, 103);
+    font-size: 18px;
+    font-weight: normal;
+    width: 100px;
+    height: 30px;
+    border-radius: 6px;
+    margin-top: 19px;
+}
+.body-right-middle-4 .content .miaoge .text-button:hover{
+    background-color: rgb(252, 232, 58);
+    color: white;
+}
+.body-right-middle-4 .content #text1 p{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: 楷体;
+    margin-top: 10px;
+    margin-left: 20px;
+    color: white;
+}
+.body-right-middle-4 .content #text1 .first{
+    margin-top: 55px;
+}
+#text2s{
+    position: absolute;
+    width: 750px;
+    height: 230px;
+    top: 2247px;
+    left: 256px;
+    background-color: rgba(155, 155, 155, 0);
+    display: none;
+}
+#text2s p{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: 楷体;
+    margin-top: 10px;
+    margin-left: 20px;
+    color: white;
+}
+#text2s .first{
+    margin-top: 45px;
+}
+.bottom{
+    width: 1536px;
+    height: 175px;
+    position: relative;
+    margin: 0 auto;
+    background-color: rgba(50,50,50,1);
+}
+.bottom-container{
+    width: 400px;
+    height: 100px;
+    position: absolute;
+    top: 35px;
+    left: 530px;
+}
+.bottom-container .bottom-container1{
+    color: #aaaaaa;
+    font-size: 12px;
+    position: absolute;
+    left: 89px;
+    top: 40px;
+}
+.bottom-container .bottom-container2{
+    color: #aaaaaa;
+    font-size: 12px;
+    position: absolute;
+    left: 228px;
+    top: 55px;
+}
+.bottom-container .bottom-container3{
+    color: #aaaaaa;
+    font-size: 12px;
+    position: absolute;
+    left: 60px;
+    top: 55px;
+}
+.bottom-container .bottom-container4{
+    color: #aaaaaa;
+    font-size: 12px;
+    position: absolute;
+    left: 13px;
+    top: 70px;
+}

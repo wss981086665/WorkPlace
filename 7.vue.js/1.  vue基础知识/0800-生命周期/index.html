@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+  <script src="js/vue.js"></script>
+</head>
+
+<body>
+
+  <div id="test">
+    <button @click="killVM">killvm</button>  <!--click的名称不能含有destory？-->
+    <p v-show="isShow">王顺顺</p>
+  </div>
+
+  <script type="text/javascript">
+    new Vue({
+      el: '#test',
+      data: {
+        isShow: true
+      },
+
+      mounted() {                  //初始化之后立即调用(1次)
+        this.intervalId = setInterval(() => { //如果用function的话,this就是指window
+          this.isShow = !this.isShow
+            console.log("---------");
+        }, 1000)
+      },
+
+      beforeDestroy() {            //死亡时前调用一次
+          //清除定时器
+          clearInterval(this.intervalId)
+      },
+
+      methods: {
+          killVM() {
+              this.$destroy()       //但是停止之后会有内存泄漏，定时器仍然在执行，需要清除定时器
+          }
+      }
+    })
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,7 @@
+server:
+  port: 8081
+
+person:
+  name: "王顺顺"
+  age: 18
+  maps: {k1: 小猫,k2: 小狗}

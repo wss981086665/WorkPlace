@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title></title>
+		<style>
+			div{
+				width: 300px;
+				height: 300px;
+				background-color: yellow;
+				float: left;
+				border: 1px solid #aaaaaa;
+				margin:  0 5px;
+			}
+			.colored{
+				background-color: green;
+			}
+		</style>
+		<script src="3.jquery-3.3.1.js"></script>
+	</head>
+	<body>
+		<button id="run">run</button>
+		<div></div>
+		<div id="mover"></div>
+		<div></div>
+		
+		<script>
+			$(function(){
+				$("#run").click(function(){
+					$("div:animated").toggleClass("colored");
+				});
+				function animatedIt(){
+					$("#mover").slideToggle("slow",animatedIt);
+				}
+				animatedIt();
+            })
+		</script>
+	</body>
+</html>

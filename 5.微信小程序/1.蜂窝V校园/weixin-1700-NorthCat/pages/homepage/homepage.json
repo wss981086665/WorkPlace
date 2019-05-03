@@ -1,0 +1,8 @@
+{
+  "enablePullDownRefresh": true,
+  "backgroundTextStyle": "dark",
+  "usingComponents": {
+    "i-notice-bar": "../../dist/notice-bar/index"
+  },
+  "navigationBarTitleText": "问题"
+}

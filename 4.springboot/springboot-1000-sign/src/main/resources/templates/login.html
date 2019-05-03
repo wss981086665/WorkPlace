@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>计算机学生信息收集系统</title>
+</head>
+<style>
+
+    /*title start*/
+    .title{
+        font-family: 楷体;
+        font-size: 45px;
+        color: royalblue;
+        margin-top: 50px;
+        margin-left: 700px;
+    }
+    /*title end*/
+
+    /*body start*/
+    .con{
+        width: 400px;
+        height: 35px;
+        margin-top: 10px;
+        border-width: 0px;
+    }
+    .btnSubmit{
+        background-color: royalblue;
+    }
+    .btnReset{
+        background-color: green;
+    }
+    .btn{
+        width: 80px;
+        height: 30px;
+        border-width: 0px;
+        margin-top: 10px;
+        font-family: 楷体;
+        font-size: 18px;
+    }
+    .btn:hover{
+        background-color: aqua;
+    }
+    .text{
+        margin-top: 50px;
+        font-family: 楷体;
+        color: greenyellow;
+    }
+    /*body end*/
+
+</style>
+<body bgcolor="#b8860b">
+    <h1 class="title" align="center">欢迎来到计算机学生信息收集系统^_^</h1>
+    <div align="center">
+        <form class="message" action="/user" method="get">
+            <input type="text" name="name" class="name con" placeholder="name"><br>
+            <input type="text" name="gender" class="gender con" placeholder="gender            Tip:男生填0，女生填1"><br>
+            <input type="text" name="idcard" class="idcard con" placeholder="idcard"><br>
+            <input type="text" name="iclass" class="iclass con" placeholder="iclass"><br>
+            <input type="hobby" name="hobby" class="hobby con" placeholder="hobby"><br>
+            <input type="submit" class="btnSubmit btn" value="提交">
+            <input type="reset" class="btnReset btn" value="清空"><br>
+            <span class="text">@www.wss.com</span>
+        </form>
+    </div>
+</body>
+</html>

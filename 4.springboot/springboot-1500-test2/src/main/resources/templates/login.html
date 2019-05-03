@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>南国猫邮箱</title>
+    <link rel="stylesheet" href="asserts/css/login.css" th:href="@{asserts/css/login.css}"/>
+    <link rel="stylesheet" href="asserts/css/cssReset.css" th:href="@{asserts/css/cssReset.css}"/>
+    <link rel="stylesheet" href="asserts/css/common.css" th:href="@{asserts/css/common.css}"/>
+</head>
+<body>
+
+<!--背景音乐-->
+<embed src="asserts/music/ccc.mp3" hidden="true" autostart="true" loop="true"></embed>
+
+<div class="top">
+    <div class="top_page"></div>
+</div>
+<div class="white"></div>
+<div class="body">
+    <div class="body_l fl">
+        <p class="sign">QQ:</p><br>
+        <hr>
+        <p class="sign" th:text="#{login.tip}">密码:</p>
+    </div>
+    <div class="body_r fr">
+
+        <!--判断msg是否为空，msg为空说明有错误-->
+
+        <form action="" th:action="@{/user/content}" method="post">
+            <p class="warn" th:text="${msg}" th:if="${not #strings.isEmpty(msg)}"></p>
+            <input type="text" class="username" name="username" th:placeholder="#{login.pusername}" placeholder="username" />
+            <input type="text" class="password" name="password" th:placeholder="#{login.ppassword}" placeholder="password"/>
+            <input type="submit" class="submit btnn fl btnn" th:value="#{login.sign}" value="登录"/><br>
+            <input type="reset" onclick="alert('清除成功')" class="reset btnn fl btnn" th:value="#{login.reset}" value="清除"/>
+        </form>
+        <div class="language">
+            <a class="btn btn-sm" th:href="@{/login.html(l='zh_CN')}"><span>中文</span></a>
+            <a class="btn btn-sm" th:href="@{/login.html(l='en_US')}"><span>English</span></a>
+        </div>
+    </div>
+</div>
+<div class="end_white"></div>
+</body>
+</html>

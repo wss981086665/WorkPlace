@@ -1,0 +1,275 @@
+html{
+    background-color: gray;
+}
+.top{
+    width: 1536px;
+    height: 70px;
+    margin: 0 auto;
+    background: url("../img/aap.jpg");
+}
+#main{
+    width: 1536px;
+    height: 450px;
+    background: chocolate;
+    margin: 0 auto;
+    position: relative;
+    /*overflow: hidden;*/
+}
+.banner{
+    width: 1536px;
+    height: 450px;
+    margin: 0 auto;
+    position: relative;     /*子类使用绝对定位，父类要使用相对定位*/
+}
+.banner-slide{
+	/* display: inline-block; */
+	width: 1536px;
+    height: 450px;
+    background-repeat: no-repeat;   /*图片不平铺*/
+    display: none;                  /*所有图片隐藏*/
+}
+.slide-active{
+    /*将非块级元素转化为块级元素*/
+    /*定义此属性之后，定义和width,heigth相关的css属性才会生效*/
+   display: block;     
+}
+.image1{
+    background: url("../img/aaw.jpg");
+}
+.image2{
+    background: url("../img/aat.jpg");
+}
+.image3{
+    background: url("../img/aat.jpg") 0 -451px;
+}
+.image4{
+    background: url("../img/aat.jpg") 0 -901px;
+}
+.image5{
+    background: url("../img/aat.jpg") 0 -1351px;
+}
+.image6{
+    background: url("../img/aai.png");
+}
+.image7{
+    background: url("../img/aaj.png");
+}
+.image8{
+    background: url("../img/aak.png");
+}
+.dots{
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    text-align: right;
+}
+.dots span{
+    display: inline-block;                              /*让三个圆点出现在同一条直线上*/
+    width: 12px;
+    height: 12px;
+    line-height: 12px;
+    border-radius: 6px;
+    background:rgba(7, 17, 27, 0.4);
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.8) inset;   /*设置白边阴影*/
+    margin-left: 8px;
+    cursor: pointer;         /*光标放上时鼠标变成小手的形状*/
+}
+.dots span.active{
+    width: 20px;
+    box-shadow: 0 0 0 2px rgba(7, 17, 27, 0.4) inset;
+    background: #fff;
+}
+#poetry{
+    position: absolute;
+    width: 250px;
+    height: 30px;
+    left: 200px;
+    top: 20px;
+    line-height: 30px;
+    font-size: 18px;
+    /*background: blueviolet;*/
+    color: green;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    cursor: pointer;
+    text-align: center;
+}
+#poetry:hover{
+    border-color: rgba(255, 255, 255, 1);
+}
+.information{
+    position: absolute;
+    bottom: 40px;
+    left: 80px;
+    width: 400px;
+    height: 120px;
+    border-radius: 10px;
+    border: 2px solid cornflowerblue;
+    background-color: rgba(255,255,0,0.3);
+}
+.information .portrait{
+    width: 100px;
+    height: 100px;
+    background: url("../img/aaa.png");
+    margin-top: 10px;
+    border-radius: 50%;
+    margin-left: 10px;
+    position: absolute;
+    cursor: pointer;
+}
+.information-index{
+    width: 270px;
+    height: 100px;
+    position: absolute;
+    right: 10px;
+    top: 20px;
+    cursor: pointer;
+}
+.information-index .font{
+    font-family: 楷体;
+    font-size: 18px;
+}
+.shun{
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    top: 5px;
+    left: 50px;
+    background-image: url("../img/shun.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-color: rgba(255,0,0,0);
+    transition: 0.2s linear;   /*引入动画*/
+    -webkit-transition: 0.2s linear;
+    -moz-transition: 0.2s linear;
+    -o-transition: 0.2s linear;
+}
+.shun:hover{
+    transform: rotate(360deg) scale(1.2);   /*创建动画:旋转360度,放大1.2倍*/
+    /*增加支持浏览器的内核*/
+    -webkit-transform: rotate(360deg) scale(1.2);
+    -moz-transform: rotate(360deg) scale(1.2);
+    -o-transform: rotate(360deg) scale(1.2);
+}
+/*.tooltips{
+    position: absolute;
+    width: 280px;
+    height: 35px;
+    top: 20px;
+    left: 187px;
+    line-height: 35px;
+    background-color: blueviolet;
+    border-radius: 5px;
+    color: white;
+    font-size: 18px;
+    opacity: 0;
+}*/
+.tooltip span{
+    width: 0;
+    height: 0;
+    position: absolute;
+    border: 8px solid transparent;
+    border-top-color: blueviolet;
+    left: 48%;
+    margin-left: -4px;
+}
+.functions{
+    width: 600px;
+    height: 40px;
+    position: absolute;
+    top: 0;
+    right: 20px;
+}
+.functions ul li{
+    width: 150px;
+    height: 35px;
+    line-height: 35px;
+    color: white;
+    text-align: center;
+    font-size: 25px;
+    font-family: 楷体;
+    cursor: pointer;
+    background-color: rgba(150,100,0,0.6);
+}
+.functions ul li a{
+    color: white;
+}
+.share{
+    width: 50px;
+    height: 230px;
+    position: absolute;
+    right: 0px;
+    top: 100px;
+    border: 2px solid slateblue;
+    cursor: pointer;
+    background-color: rgba(255,255,255,0.4);
+}
+.share-img{
+    width: 44px;
+    height: 44px;
+    top: 3px;
+    right: 3px;
+    position: absolute;
+    background: url("../img/aaq.png");
+    background-color: rgba(1,1,1,0);
+}
+.share-font{
+    font-size: 33px;
+    font-family: 楷体;
+    position: absolute;
+    top: 55px;
+    left: 8px;
+    color: blue;
+}
+#content{
+    border: 2px solid saddlebrown;
+    position: absolute;
+    display: none;
+    width: 300px;
+    height: 500px;
+    font-size: 19px;
+    font-family: 楷体;
+    text-align: center;
+    color: #292929;
+    top: 60px;
+    z-index: 2;
+    left: 180px;
+    background: blanchedalmond;
+    cursor: pointer;
+}
+#light1,
+#light2,
+#light3{
+    width: 1536px;
+    padding-left: 10px;
+    margin: 0 auto;
+}
+#light1 a,
+#light2 a,
+#light3 a{
+    width: 23px;
+    height: 23px;
+    float: left;
+    border: 1px solid blueviolet;
+    margin-left: 3px;
+    margin-top: 3px;
+}
+#light1 a.active2{
+    box-shadow: 0 0 0 0 rgba(7, 17, 27, 0.4) inset;
+    background: blueviolet;
+}
+#light2 a.active3{
+    box-shadow: 0 0 0 0 rgba(7, 17, 27, 0.4) inset;
+    background: url("../img/aat2.jpg");
+}
+#light3 a.active4{
+     box-shadow: 0 0 0 0 rgba(7, 17, 27, 0.4) inset;
+     background: blueviolet;
+}
+.light-bottom{
+    width: 1530px;
+    height: 82px;
+    border: 3px solid chocolate;
+    margin: 0 auto;
+    background-color: rgba(250, 178, 127,0.2);
+}
+

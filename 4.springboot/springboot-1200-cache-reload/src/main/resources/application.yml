@@ -1,0 +1,20 @@
+spring:
+  datasource:
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.jdbc.Driver
+    url: jdbc:mysql://172.36.137.218:3306/spring_cache
+
+    #指定数据库文件，用来创建数据库
+#    schema:
+#      - classpath:sql/department.sql
+#      - classpath:sql/employee.sql
+
+  redis:
+    host: 172.36.137.218
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+debug: true
+

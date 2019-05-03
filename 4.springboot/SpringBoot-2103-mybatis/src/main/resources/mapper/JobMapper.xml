@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.wss.demo.mapper.JobMapper">
+    <resultMap type="com.wss.demo.domain.Job" id="JobInfo">
+        <id column="id" property="id" />
+        <result column="name" property="name" />
+        <result column="description" property="description" />
+        <collection property="users" column="id"
+                    ofType="com.wss.demo.domain.User"
+                    select="com.wss.demo.mapper.UserMapper.selectByJobId" />
+    </resultMap>
+
+    <select id="selectById" parameterType="Integer" resultMap="JobInfo">
+        select id, name, description
+        from job where id = #{id};
+    </select>
+
+    <select id="selectBriefById" parameterType="Integer"
+            resultType="com.wss.demo.domain.Job">
+        select id, name, description
+        from job where id = #{id};
+    </select>
+
+    <select id="selectAll" resultMap="JobInfo">
+        select id, name, description from job
+    </select>
+
+    <insert id="insert" parameterType="com.wss.demo.domain.Job"
+            useGeneratedKeys="true" keyProperty="id">
+        insert into job(name, description)
+        values(#{name}, #{description});
+    </insert>
+
+    <update id="update" parameterType="com.wss.demo.domain.Job">
+        update job
+        <set>
+            <if test="name != null and name != ''">
+                name = #{name},
+            </if>
+            <if test="description != null and description != ''">
+                description = #{description},
+            </if>
+        </set>
+        where id = #{id};
+    </update>
+
+    <delete id="delete" parameterType="Integer">
+        delete from job where id = #{id};
+    </delete>
+</mapper>

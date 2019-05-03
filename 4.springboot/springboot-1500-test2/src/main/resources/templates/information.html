@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.or">
+	<head>
+		<meta charset="UTF-8">
+		<title></title>
+		<link rel="stylesheet" href="asserts/css/information.css" th:href="@{/asserts/css/information.css}">
+	</head>
+	<body>
+		<div class="body">
+			<div  class="information">
+				<p class="word">[[${session.mbg}]]</p>
+			</div>
+			<form action="/user/content/a">
+				<input type="submit" value="返回" />
+			</form>
+		</div>	
+	</body>
+</html>

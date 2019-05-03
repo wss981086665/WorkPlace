@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    username: admin
+    password: 123456
+    driver-class-name: com.mysql.jdbc.Driver
+    url: jdbc:mysql://47.106.242.51:3306/test
+
+#    schema:
+#    - classpath:sql/student.sql
+
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+
+#debug: true

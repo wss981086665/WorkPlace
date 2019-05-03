@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+
+<body>
+    <script type="text/javascript" src="js/vue.js"></script>
+    <div id="app">
+        <h1>1.双大括号表达式</h1>
+        <input type="text" v-model="username">
+        <p>hello {{username}}</p>
+        <p v-text="msg"></p>
+        <p v-html="msg"></p>
+
+        <h2>2.指令一:强制数据绑定</h2>
+        <img v-bind:src="imgUrl">
+        <!--强制数据绑定语法-->
+        <img :src="imgUrl">
+        <!--更简洁的强制数据绑定语法-->
+
+        <h2>3.指令二:绑定事件监听</h2>
+        <!--传输参数非必需,需要时传入-->
+        <button v-on:click="test">test1</button>
+        <!--绑定事件监听语法-->
+        <button @click="test2(msg)">test2</button>
+        <!--更简洁的绑定事件监听语法-->
+
+    </div>
+    <script>
+        const app = new Vue({
+            el: '#app',
+            data: {
+                username: 'wsswss',
+                msg: '<a href="http://www.xztywss.top">谢清照</a>',
+                imgUrl: 'https://cn.vuejs.org/images/logo.png'
+            },
+            methods: {
+                //所有事件函数都写在这个配置里面
+                test() {
+                    alert("信鸽")
+                },
+                test2(content) {
+                    alert(content)
+                }
+            }
+        })
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>南国猫邮箱</title>
+    <link rel="stylesheet" href="asserts/css/login.css" th:href="@{/asserts/css/login.css}">
+</head>
+<body>
+     <div align="center">
+         <form class="body" action="user/login" th:action="@{user/login}" method="post">
+             <h1>请登陆</h1>
+             <input type="text" name="sendmail" placeholder="Email" class="email"><br>
+             <input type="submit" class="sign" value="登陆">
+         </form>
+     </div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+</head>
+
+<body>
+  <script type="text/javascript" src="js/vue.js"></script>
+  <div class="container">
+    <div id="app">
+      <input type="text" v-model="username">
+      <p>hello {{username}}</p>
+      <div v-html="msg"></div>
+      <button @click="test1">test1</button>
+      <button @click="test2('test2')">test2</button>
+      <button @click="test3(msg)">test3</button>
+    </div>
+  </div>
+  <script>
+    const app = new Vue({
+      el: "#app",
+      data: {
+        username: "jianzhijian",
+        msg: "<a href='http://www.xztywss.top'>I will carry you</a>"
+      },
+      methods: {
+        test1() {
+            alert("hello")
+        },
+        test2(content) {
+            alert(content)
+        },
+        test3(content) {
+            alert(content)
+        }
+      }
+    })
+  </script>
+</body>
+
+</html>

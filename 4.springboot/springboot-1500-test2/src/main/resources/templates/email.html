@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>北国猫邮箱</title>
+    <style type="text/css">
+        /*top start*/
+        .tops{
+            font-size: 25px;
+            font-family: 楷体;
+            color: greenyellow;
+        }
+        .top{
+            margin-left: 900px;
+            font-size: 25px;
+            font-family: 楷体;
+        }
+        /*top end*/
+
+        /*body start*/
+        .container{
+            margin-top: 0px;
+            margin-left: 150px;
+            font-size: 22px;
+            font-family: 楷体;
+        }
+        .email{
+            width: 350px;
+            height: 25px;
+        }
+        .topic{
+            width: 350px;
+            height: 25px;
+        }
+        .content{
+            width: 350px;
+        }
+        /*body end*/
+
+        /*button start*/
+        .btn{
+            width: 70px;
+            height: 30px;
+            border: none;
+            font-family: 楷体;
+            font-size: 18px;
+        }
+        .btn:hover{
+            background-color: aqua;
+        }
+        .btn-send{
+            background-color: blue;
+        }
+        .btn-send:focus{
+            background: red;
+        }
+        .btn-reset{
+            background-color: green;
+        }
+        /*button end*/
+    </style>
+</head>
+<body background="aaa.jpg" bgcolor="#b8860b">
+
+<audio controls="controls" autoplay="autoplay" loop=-1>
+    <source src="asserts/music/bbb.flac" type="audio/mp3"></source>
+</audio>
+
+<div class="top">
+    <h1>邮件群发:信息反馈系统</h1>
+</div>
+<div>
+    <form action="/user/email" th:action="@{/user/email}" class="container" method="post">
+        <span class="tops" name="emailsender">用户邮箱:[[${session.loginUser}]]@qq.com</span><br>
+        <span class="tops">Send To-->南国猫客服中心</span>
+        <hr>
+        <span>主题</span><br><input name="topic" type="text" class="topic con" placeholder="topic"><br>
+        <span>想对我们说的话--></span><br><textarea name="content" class="content con" rows="10" placeholder="content"></textarea><br>
+        <input type="submit" onclick="alert('正在发送..稍后将会返回信息收集系统页面')" class="btn btn-send" value="发送">
+        <input type="reset" class="btn btn-reset" value="清除">
+    </form>
+</div>
+</body>
+</html>

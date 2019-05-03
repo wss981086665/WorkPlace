@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-module
+  type="WEB"
+  name="servlet_0200_upload"
+  id="myeclipse.1533164128069"
+  context-root="/servlet_0200_upload"
+  j2ee-spec="5.0"
+  archive="servlet_0200_upload.war">
+  <attributes>
+    <attribute name="webrootdir" value="WebRoot" />
+  </attributes>
+</project-module>
+
